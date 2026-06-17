@@ -28,10 +28,11 @@ The following versions were used to produce the results in the manuscript:
 analysis/
   scripts/    numbered pipeline scripts (run in order)
   src/        shared library functions
-  results/    figures and other output
+  results/    figures and other outputs from scripts
 data/
   raw/        species information and unprocessed input files
   processed/  intermediate data produced by the scripts
+results/
 ```
 
 ## Scripts
