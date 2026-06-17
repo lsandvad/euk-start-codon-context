@@ -32,7 +32,6 @@ analysis/
 data/
   raw/        species information and unprocessed input files
   processed/  intermediate data produced by the scripts
-tests/        CI test fixtures
 ```
 
 ## Scripts
