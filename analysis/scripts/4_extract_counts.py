@@ -3,7 +3,7 @@ from pathlib import Path
 from tqdm import tqdm
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-SPECIES_INFO_DIR = PROJECT_ROOT / "data" / "raw" / "species_information"
+SPECIES_GROUPS_CSV = PROJECT_ROOT / "data" / "processed" / "species_groups.csv"
 TRANSCRIPTS_DIR = PROJECT_ROOT / "data" / "processed" / "transcripts"
 COUNTS_DIR = PROJECT_ROOT / "data" / "processed" / "counts"
 
@@ -52,7 +52,7 @@ def extract_counts_for_species(species):
 def __main__():
     species_list = list(
         pd.read_csv(
-            SPECIES_INFO_DIR / "species_groups.csv",
+            SPECIES_GROUPS_CSV,
             delimiter=";"
         )["Species"]
     )

@@ -5,7 +5,7 @@ from pathlib import Path
 from tqdm import tqdm
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-SPECIES_INFO_DIR = PROJECT_ROOT / "data" / "raw" / "species_information"
+SPECIES_GROUPS_CSV = PROJECT_ROOT / "data" / "processed" / "species_groups.csv"
 ALIGNMENTS_DIR = PROJECT_ROOT / "data" / "processed" / "local_start_codon_context" / "alignments"
 TRANSCRIPTS_DIR = PROJECT_ROOT / "data" / "processed" / "transcripts"
 CODON2_DIR = PROJECT_ROOT / "data" / "processed" / "codon2_analysis"
@@ -72,7 +72,7 @@ def main():
     CODON2_DIR.mkdir(parents=True, exist_ok=True)
 
     species_list = list(
-        pd.read_csv(SPECIES_INFO_DIR / "species_groups.csv", delimiter=";")["Species"]
+        pd.read_csv(SPECIES_GROUPS_CSV, delimiter=";")["Species"]
     )
 
     codon2_all = {}

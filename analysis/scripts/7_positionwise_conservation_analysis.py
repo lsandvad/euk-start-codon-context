@@ -17,7 +17,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "analysis" / "src"))
 from distances import perform_clr_transformation
 
-SPECIES_INFO_DIR = PROJECT_ROOT / "data" / "raw" / "species_information"
+SPECIES_GROUPS_CSV = PROJECT_ROOT / "data" / "processed" / "species_groups.csv"
 FREQ_MATRICES_CORRECTED_DIR = PROJECT_ROOT / "data" / "processed" / "local_start_codon_context" / "frequency_matrices" / "corrected"
 FREQ_MATRICES_UNCORRECTED_DIR = PROJECT_ROOT / "data" / "processed" / "local_start_codon_context" / "frequency_matrices" / "uncorrected"
 RESULTS_DIR = PROJECT_ROOT / "analysis" / "results" / "figures" / "positionwise_distances"
@@ -106,7 +106,7 @@ def plot_bar_comparison(values_uncorrected, values_corrected, ylabel, output_pat
 if __name__ == "__main__":
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
-    df_species = pd.read_csv(SPECIES_INFO_DIR / "species_groups.csv", delimiter=";")
+    df_species = pd.read_csv(SPECIES_GROUPS_CSV, delimiter=";")
     species_list = list(df_species['Species'])
     colors = sns.color_palette("bright")
 

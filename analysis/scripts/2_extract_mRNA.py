@@ -12,7 +12,7 @@ GFF_DIR = PROJECT_ROOT / "data" / "raw" / "genomic_gff"
 FNA_DIR = PROJECT_ROOT / "data" / "raw" / "genomic_fna"
 TRANSCRIPTS_DIR = PROJECT_ROOT / "data" / "processed" / "transcripts_info"
 TRANSCRIPTS_OUT_DIR = PROJECT_ROOT / "data" / "processed" / "transcripts"
-SPECIES_INFO_DIR = PROJECT_ROOT / "data" / "raw" / "species_information"
+SPECIES_GROUPS_CSV = PROJECT_ROOT / "data" / "processed" / "species_groups.csv"
 
 
 class ExtractSequences:
@@ -646,7 +646,7 @@ def main():
 
 	# Extract dict with species and belonging group
 	# Read the CSV file into a DataFrame
-	df_species = pd.read_csv(SPECIES_INFO_DIR / "species_groups.csv", delimiter=";")
+	df_species = pd.read_csv(SPECIES_GROUPS_CSV, delimiter=";")
 	species_list = list(df_species["Species"])
 	
 	"""

@@ -3,7 +3,7 @@ from pathlib import Path
 from tqdm import tqdm
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-SPECIES_INFO_DIR = PROJECT_ROOT / "data" / "raw" / "species_information"
+SPECIES_GROUPS_CSV = PROJECT_ROOT / "data" / "processed" / "species_groups.csv"
 TRANSCRIPTS_DIR = PROJECT_ROOT / "data" / "processed" / "transcripts"
 LOCAL_CONTEXT_DIR = PROJECT_ROOT / "data" / "processed" / "local_start_codon_context"
 ALIGNMENTS_DIR = LOCAL_CONTEXT_DIR / "alignments"
@@ -271,7 +271,7 @@ def __main__():
 
 	#Extract dict with species and belonging group
 	#Read the CSV file into a DataFrame
-	species_list = list(pd.read_csv(SPECIES_INFO_DIR / "species_groups.csv", delimiter=";")["Species"])
+	species_list = list(pd.read_csv(SPECIES_GROUPS_CSV, delimiter=";")["Species"])
 
 	#Generate data for all species in dataset
 	for species in tqdm(species_list, desc=f"Processing species..."):
