@@ -6,4 +6,4 @@ README.txt
 
 /tests
 .github
-results/
+/results/**
