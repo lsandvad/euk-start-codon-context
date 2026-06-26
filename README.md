@@ -1,6 +1,6 @@
 # Composition-corrected analysis of eukaryotic start-codon contexts reveals conserved and lineage-associated initiation signals
 
-![Graphical Abstract](analysis/results/figures/graphical_abstract.png)
+<img src="analysis/results/figures/graphical_abstract.png" alt="Graphical Abstract" width="600">
 
 This repository contains the source code used in the manuscript *Composition-corrected analysis of eukaryotic start-codon contexts reveals conserved and lineage-associated initiation signals*.
 
