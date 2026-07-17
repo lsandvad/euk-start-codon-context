@@ -73,3 +73,14 @@ Generates the information logo figure used in the graphical abstract.
 
 **9. `9_get_counts_and_background_frequencies.ipynb`**
 Produces supplementary tables reporting sequence counts and background nucleotide distribution frequencies for each species.
+### Bayesian TIS/codon-2 analyses
+
+Scripts `10` to `16` in `analysis/scripts/` reproduce the compositional
+Bayesian TIS/codon-2 analyses and associated manuscript figures. See
+`BAYESIAN_ANALYSIS_README.md` for inputs, run commands, and generated outputs.
+
+These scripts use the existing processed count and codon-frequency files under
+`data/processed/`, plus small support files under
+`data/processed/bayesian_tis_codon2/`. Additional Python dependencies are listed
+in `requirements-bayesian.txt`; R plotting dependencies are listed in
+`README_R_bayesian.md`.
